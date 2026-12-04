@@ -1,0 +1,65 @@
+tipo,codigo,nombre,apellido,edad,ciclo,carrera,cursos,modalidad_pref
+CC,DEMO001,Estudiante 01,Demo,21,2,Ciencias de la Computacion,Aplicaciones de Ciencias de la Computación;introducción a los Algoritmos;Seminario de Investigación Académica Crítica y Comunicación;,10
+CC,DEMO002,Estudiante 02,Demo,21,2,Ciencias de la Computacion,Cálculo I;Organización y Dirección De Empresas;Matemática Básica;,10
+REGULAR,DEMO003,Estudiante 03,Demo,19,2,Ingenieria de Sistemas,Matemática Básica;Cálculo I;Seminario de Investigación Académica Crítica y Comunicación;introducción a los Algoritmos;,10
+CC,DEMO004,Estudiante 04,Demo,19,4,Ciencias de la Computacion,Aplicaciones de Ciencias de la Computación;Cálculo I;Organización y Dirección De Empresas;,10
+REGULAR,DEMO005,Estudiante 05,Demo,20,3,Ingenieria de Software,Matemática Básica;introducción a los Algoritmos;,10
+CC,DEMO006,Estudiante 06,Demo,19,3,Ciencias de la Computacion,Cálculo I;Organización y Dirección De Empresas;introducción a los Algoritmos;,10
+CC,DEMO007,Estudiante 07,Demo,23,4,Ciencias de la Computacion,Cálculo I;Seminario de Investigación Académica Crítica y Comunicación;Aplicaciones de Ciencias de la Computación;Organización y Dirección De Empresas;,10
+REGULAR,DEMO008,Estudiante 08,Demo,18,3,Ingenieria de Software,Aplicaciones de Ciencias de la Computación;Seminario de Investigación Académica Crítica y Comunicación;Cálculo I;,10
+CC,DEMO009,Estudiante 09,Demo,20,1,Ciencias de la Computacion,Cálculo I;Matemática Básica;introducción a los Algoritmos;,10
+CC,DEMO010,Estudiante 10,Demo,21,2,Ciencias de la Computacion,Aplicaciones de Ciencias de la Computación;Cálculo I;Seminario de Investigación Académica Crítica y Comunicación;,10
+REGULAR,DEMO011,Estudiante 11,Demo,21,1,Ingenieria de Software,introducción a los Algoritmos;Organización y Dirección De Empresas;,10
+REGULAR,DEMO012,Estudiante 12,Demo,21,5,Ingenieria de Sistemas,Seminario de Investigación Académica Crítica y Comunicación;Matemática Básica;Aplicaciones de Ciencias de la Computación;,10
+CC,DEMO013,Estudiante 13,Demo,19,5,Ciencias de la Computacion,Cálculo I;Matemática Básica;Organización y Dirección De Empresas;Seminario de Investigación Académica Crítica y Comunicación;,10
+CC,DEMO014,Estudiante 14,Demo,19,7,Ciencias de la Computacion,Cálculo I;Aplicaciones de Ciencias de la Computación;,10
+CC,DEMO015,Estudiante 15,Demo,20,4,Ciencias de la Computacion,Organización y Dirección De Empresas;Seminario de Investigación Académica Crítica y Comunicación;Matemática Básica;,10
+REGULAR,DEMO016,Estudiante 16,Demo,23,1,Ingenieria de Sistemas,Matemática Básica;Cálculo I;Seminario de Investigación Académica Crítica y Comunicación;Aplicaciones de Ciencias de la Computación;,10
+CC,DEMO017,Estudiante 17,Demo,20,2,Ciencias de la Computacion,Organización y Dirección De Empresas;Matemática Básica;Aplicaciones de Ciencias de la Computación;,10
+CC,DEMO018,Estudiante 18,Demo,18,5,Ciencias de la Computacion,Aplicaciones de Ciencias de la Computación;Organización y Dirección De Empresas;,10
+CC,DEMO019,Estudiante 19,Demo,20,3,Ciencias de la Computacion,Cálculo I;Matemática Básica;introducción a los Algoritmos;,10
+CC,DEMO020,Estudiante 20,Demo,21,2,Ciencias de la Computacion,Organización y Dirección De Empresas;introducción a los Algoritmos;Matemática Básica;,10
+REGULAR,DEMO021,Estudiante 21,Demo,24,3,Ingenieria de Sistemas,Seminario de Investigación Académica Crítica y Comunicación;Organización y Dirección De Empresas;,10
+CC,DEMO022,Estudiante 22,Demo,22,4,Ciencias de la Computacion,Organización y Dirección De Empresas;introducción a los Algoritmos;Seminario de Investigación Académica Crítica y Comunicación;,10
+REGULAR,DEMO023,Estudiante 23,Demo,19,9,Ingenieria de Software,Cálculo I;Seminario de Investigación Académica Crítica y Comunicación;Matemática Básica;introducción a los Algoritmos;,10
+CC,DEMO024,Estudiante 24,Demo,23,3,Ciencias de la Computacion,Cálculo I;Matemática Básica;Organización y Dirección De Empresas;,10
+REGULAR,DEMO025,Estudiante 25,Demo,19,6,Ingenieria de Sistemas,Aplicaciones de Ciencias de la Computación;Organización y Dirección De Empresas;,10
+REGULAR,DEMO026,Estudiante 26,Demo,19,7,Ingenieria de Software,Aplicaciones de Ciencias de la Computación;Matemática Básica;Cálculo I;,10
+CC,DEMO027,Estudiante 27,Demo,18,10,Ciencias de la Computacion,Cálculo I;Seminario de Investigación Académica Crítica y Comunicación;Organización y Dirección De Empresas;,10
+REGULAR,DEMO028,Estudiante 28,Demo,18,2,Ingenieria de Sistemas,introducción a los Algoritmos;Cálculo I;Aplicaciones de Ciencias de la Computación;Organización y Dirección De Empresas;,10
+CC,DEMO029,Estudiante 29,Demo,18,4,Ciencias de la Computacion,Matemática Básica;Organización y Dirección De Empresas;introducción a los Algoritmos;Cálculo I;,10
+CC,DEMO030,Estudiante 30,Demo,17,10,Ciencias de la Computacion,Matemática Básica;Organización y Dirección De Empresas;,10
+CC,DEMO031,Estudiante 31,Demo,19,2,Ciencias de la Computacion,introducción a los Algoritmos;Cálculo I;Aplicaciones de Ciencias de la Computación;,10
+REGULAR,DEMO032,Estudiante 32,Demo,24,3,Ingenieria de Software,Seminario de Investigación Académica Crítica y Comunicación;Organización y Dirección De Empresas;,10
+CC,DEMO033,Estudiante 33,Demo,19,3,Ciencias de la Computacion,introducción a los Algoritmos;Aplicaciones de Ciencias de la Computación;Cálculo I;,10
+REGULAR,DEMO034,Estudiante 34,Demo,19,2,Ingenieria de Software,Aplicaciones de Ciencias de la Computación;Cálculo I;Organización y Dirección De Empresas;,10
+CC,DEMO035,Estudiante 35,Demo,21,2,Ciencias de la Computacion,Organización y Dirección De Empresas;Aplicaciones de Ciencias de la Computación;,10
+REGULAR,DEMO036,Estudiante 36,Demo,20,10,Ingenieria de Software,Cálculo I;Aplicaciones de Ciencias de la Computación;,10
+REGULAR,DEMO037,Estudiante 37,Demo,19,3,Ingenieria de Sistemas,Matemática Básica;Aplicaciones de Ciencias de la Computación;,10
+CC,DEMO038,Estudiante 38,Demo,22,2,Ciencias de la Computacion,Seminario de Investigación Académica Crítica y Comunicación;Matemática Básica;Cálculo I;,10
+CC,DEMO039,Estudiante 39,Demo,19,3,Ciencias de la Computacion,Seminario de Investigación Académica Crítica y Comunicación;Organización y Dirección De Empresas;,10
+CC,DEMO040,Estudiante 40,Demo,21,7,Ciencias de la Computacion,introducción a los Algoritmos;Matemática Básica;Seminario de Investigación Académica Crítica y Comunicación;Cálculo I;,10
+CC,DEMO041,Estudiante 41,Demo,18,6,Ciencias de la Computacion,Matemática Básica;introducción a los Algoritmos;Cálculo I;Aplicaciones de Ciencias de la Computación;,10
+CC,DEMO042,Estudiante 42,Demo,19,4,Ciencias de la Computacion,Aplicaciones de Ciencias de la Computación;Seminario de Investigación Académica Crítica y Comunicación;Organización y Dirección De Empresas;,10
+REGULAR,DEMO043,Estudiante 43,Demo,20,3,Ingenieria de Sistemas,Aplicaciones de Ciencias de la Computación;introducción a los Algoritmos;Seminario de Investigación Académica Crítica y Comunicación;Cálculo I;,10
+CC,DEMO044,Estudiante 44,Demo,17,1,Ciencias de la Computacion,Organización y Dirección De Empresas;Aplicaciones de Ciencias de la Computación;,10
+REGULAR,DEMO045,Estudiante 45,Demo,20,3,Ingenieria de Software,Aplicaciones de Ciencias de la Computación;Matemática Básica;Organización y Dirección De Empresas;,10
+REGULAR,DEMO046,Estudiante 46,Demo,20,5,Ingenieria de Software,Aplicaciones de Ciencias de la Computación;introducción a los Algoritmos;Seminario de Investigación Académica Crítica y Comunicación;,10
+CC,DEMO047,Estudiante 47,Demo,24,2,Ciencias de la Computacion,Seminario de Investigación Académica Crítica y Comunicación;Cálculo I;introducción a los Algoritmos;Organización y Dirección De Empresas;,10
+CC,DEMO048,Estudiante 48,Demo,21,2,Ciencias de la Computacion,Aplicaciones de Ciencias de la Computación;Cálculo I;Organización y Dirección De Empresas;Seminario de Investigación Académica Crítica y Comunicación;,10
+CC,DEMO049,Estudiante 49,Demo,22,6,Ciencias de la Computacion,Seminario de Investigación Académica Crítica y Comunicación;Aplicaciones de Ciencias de la Computación;Matemática Básica;Cálculo I;,10
+CC,DEMO050,Estudiante 50,Demo,22,1,Ciencias de la Computacion,Organización y Dirección De Empresas;Matemática Básica;,10
+CC,DEMO051,Estudiante 51,Demo,22,6,Ciencias de la Computacion,Seminario de Investigación Académica Crítica y Comunicación;Organización y Dirección De Empresas;,10
+CC,DEMO052,Estudiante 52,Demo,21,7,Ciencias de la Computacion,introducción a los Algoritmos;Aplicaciones de Ciencias de la Computación;,10
+CC,DEMO053,Estudiante 53,Demo,22,1,Ciencias de la Computacion,introducción a los Algoritmos;Matemática Básica;Cálculo I;,10
+CC,DEMO054,Estudiante 54,Demo,20,2,Ciencias de la Computacion,introducción a los Algoritmos;Cálculo I;Aplicaciones de Ciencias de la Computación;,10
+CC,DEMO055,Estudiante 55,Demo,20,2,Ciencias de la Computacion,Organización y Dirección De Empresas;Aplicaciones de Ciencias de la Computación;introducción a los Algoritmos;Cálculo I;,10
+CC,DEMO056,Estudiante 56,Demo,24,1,Ciencias de la Computacion,Seminario de Investigación Académica Crítica y Comunicación;introducción a los Algoritmos;Aplicaciones de Ciencias de la Computación;,10
+REGULAR,DEMO057,Estudiante 57,Demo,24,2,Ingenieria de Software,Organización y Dirección De Empresas;Matemática Básica;,10
+CC,DEMO058,Estudiante 58,Demo,21,1,Ciencias de la Computacion,Aplicaciones de Ciencias de la Computación;Cálculo I;Matemática Básica;Organización y Dirección De Empresas;,10
+CC,DEMO059,Estudiante 59,Demo,19,1,Ciencias de la Computacion,Organización y Dirección De Empresas;Matemática Básica;Aplicaciones de Ciencias de la Computación;,10
+CC,DEMO060,Estudiante 60,Demo,19,8,Ciencias de la Computacion,Seminario de Investigación Académica Crítica y Comunicación;Matemática Básica;introducción a los Algoritmos;,10
+CC,DEMO061,Estudiante 61,Demo,22,7,Ciencias de la Computacion,Seminario de Investigación Académica Crítica y Comunicación;introducción a los Algoritmos;Aplicaciones de Ciencias de la Computación;,10
+CC,DEMO062,Estudiante 62,Demo,19,5,Ciencias de la Computacion,Matemática Básica;Seminario de Investigación Académica Crítica y Comunicación;introducción a los Algoritmos;,10
+REGULAR,DEMO063,Estudiante 63,Demo,20,1,Ingenieria de Software,Cálculo I;Matemática Básica;introducción a los Algoritmos;,10
+CC,DEMO064,Estudiante 64,Demo,19,3,Ciencias de la Computacion,Seminario de Investigación Académica Crítica y Comunicación;Organización y Dirección De Empresas;,10
