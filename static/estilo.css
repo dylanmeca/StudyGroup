@@ -1,0 +1,25 @@
+* { box-sizing: border-box; }
+body { font-family: Arial, sans-serif; margin: 0; background: #f1f5f9; color: #243247; }
+header, footer { background: #254b74; color: white; padding: 20px; text-align: center; }
+header h1 { margin: 0; }
+nav a { color: white; display: inline-block; margin: 5px 12px; }
+main { max-width: 1000px; margin: 20px auto; padding: 0 15px; }
+section { background: white; padding: 20px; border: 1px solid #d4dce4; border-radius: 6px; margin-bottom: 18px; }
+h2 { color: #254b74; margin-top: 0; }
+input, textarea, button { font: inherit; padding: 9px; margin: 5px 0; border: 1px solid #aeb9c6; border-radius: 4px; }
+textarea { display: block; width: 100%; min-height: 70px; }
+button { background: #254b74; color: white; border: 0; cursor: pointer; }
+button:disabled { opacity: .6; cursor: default; }
+.campos { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
+.campos input { display: block; width: 100%; }
+.campos button { align-self: end; }
+.tabla { overflow: auto; max-height: 360px; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { padding: 9px; border-bottom: 1px solid #d4dce4; text-align: left; }
+th { background: #e5edf7; position: sticky; top: 0; }
+.grupo { border-bottom: 1px solid #ddd; padding: 6px 0 12px; }
+.aviso { padding: 12px; background: #e2edf8; border-left: 4px solid #254b74; }
+.pequeno { font-size: 13px; color: #475569; }
+#respuesta { white-space: pre-wrap; line-height: 1.5; }
+#resultados { font-size: 14px; }
+a { color: #254b74; }
