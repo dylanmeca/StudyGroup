@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>StudyGroup</title>
+    <link rel="stylesheet" href="{{ url_for('static', path='estilo.css') }}">
+</head>
+<body>
+<header>
+    <h1>StudyGroup</h1>
+    <p>Study&amp;Connect | Encuentra compañeros y estudia en equipo.</p>
+    <nav><a href="#companeros">Compañeros</a> <a href="#grupos">Grupos</a> <a href="#ia">Asistente IA</a> <a href="#registro">Registro</a></nav>
+</header>
+<main>
+    {% if mensaje %}<p class="aviso" role="status">{{ mensaje }}</p>{% endif %}
+    <section id="ia">
+        <h2>Asistente Gemini + ADK</h2>
+        <p>Busca compañeros, encuentra grupos o prepara la creación o unión a un grupo. Escribe o usa el micrófono.</p>
+        <p class="pequeno">El texto de tu consulta se envía a Gemini. El reconocimiento de voz depende del navegador. No incluyas datos personales.</p>
+        <form id="form-ia">
+            <label for="pregunta">Tu consulta</label>
+            <textarea id="pregunta" maxlength="500" required placeholder="Busca grupos de Cálculo I"></textarea>
+            <button type="button" id="microfono">🎙 Hablar</button>
+            <button type="submit" id="enviar">Consultar</button>
+            <button type="button" id="leer">Escuchar respuesta</button>
+        </form>
+        <p id="estado" role="status"></p>
+        <div id="respuesta" aria-live="polite"></div>
+        <p id="tools" class="pequeno"></p>
+        <div id="resultados"></div>
+        <div id="confirmacion"></div>
+    </section>
+    <section id="companeros">
+        <h2>Buscar compañeros</h2>
+        <form method="get" action="/#companeros">
+            <label for="criterio">Curso o carrera</label>
+            <input id="criterio" name="criterio" value="{{ criterio }}" placeholder="Cálculo I">
+            <button>Buscar</button> <a href="/#companeros">Ver todos</a>
+        </form>
+        <p>{{ estudiantes|length }} coincidencia(s)</p>
+        <div class="tabla"><table>
+            <thead><tr><th>Estudiante</th><th>Carrera</th><th>Ciclo</th><th>Cursos</th></tr></thead>
+            <tbody>{% for e in estudiantes %}
+            <tr><td>{{ e.nombre }}</td><td>{{ e.carrera }}</td><td>{{ e.ciclo }}</td><td>{{ e.cursos|join(', ') }}</td></tr>
+            {% else %}<tr><td colspan="4">No hay coincidencias.</td></tr>{% endfor %}</tbody>
+        </table></div>
+    </section>
+    <section id="grupos">
+        <h2>Grupos de estudio</h2>
+        <form method="get" action="/#grupos">
+            <label for="curso-busqueda">Buscar por curso o nombre</label>
+            <input id="curso-busqueda" name="curso" value="{{ curso }}" placeholder="Cálculo I">
+            <button>Buscar grupos</button> <a href="/#grupos">Ver todos</a>
+        </form>
+        <p>{{ grupos|length }} grupo(s)</p>
+        {% for g in grupos %}
+        <article class="grupo">
+            <h3>{{ g.nombre }} (ID {{ g.id }})</h3>
+            <p>{{ g.curso }} | {{ g.horario }} | {{ g.integrantes.split(';')|length if g.integrantes else 0 }} integrante(s)</p>
+            <form method="post" action="/">
+                <input type="hidden" name="accion" value="unir">
+                <input type="hidden" name="grupo_id" value="{{ g.id }}">
+                <input name="codigo" aria-label="Código de estudiante" placeholder="DEMO004" required>
+                <button>Unirme</button>
+            </form>
+        </article>
+        {% else %}<p>No hay grupos que coincidan.</p>{% endfor %}
+        <h3>Crear un grupo</h3>
+        <form method="post" action="/" class="campos">
+            <input type="hidden" name="accion" value="crear">
+            <label>Nombre del grupo<input name="nombre" required maxlength="100"></label>
+            <label>Curso<input name="curso" required maxlength="100"></label>
+            <label>Horario<input name="horario" required maxlength="100"></label>
+            <label>Tu código de prueba<input name="codigo" required placeholder="DEMO004"></label>
+            <button>Crear grupo</button>
+        </form>
+    </section>
+    <section id="registro">
+        <h2>Registrar estudiante de prueba</h2>
+        <form method="post" action="/" class="campos">
+            <input type="hidden" name="accion" value="registrar">
+            <label>Código ficticio<input name="codigo" required maxlength="30"></label>
+            <label>Nombre ficticio<input name="nombre" required maxlength="80"></label>
+            <label>Apellido ficticio<input name="apellido" required maxlength="80"></label>
+            <label>Edad<input name="edad" type="number" min="16" max="100" required></label>
+            <label>Ciclo<input name="ciclo" type="number" min="1" max="10" required></label>
+            <label>Carrera<input name="carrera" required maxlength="100"></label>
+            <label>Cursos (separados por ;)<input name="cursos" required maxlength="500"></label>
+            <button>Registrar</button>
+        </form>
+    </section>
+</main>
+<footer>StudyGroup · Grupo 5 · TB4</footer>
+<script src="{{ url_for('static', path='voz.js') }}"></script>
+</body>
+</html>
